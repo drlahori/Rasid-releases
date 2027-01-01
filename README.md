@@ -8,9 +8,9 @@
 - Reports: sales, calendar, best sellers and purchases
 - Automatic backup to your own Google Drive
 
-**Download:** see the latest version under [Releases](https://github.com/drlahori/Rasid-releases/releases/latest).
+**Download:** see the latest version under [Releases](https://github.com/drlahori/InvoBag/releases/latest).
 
-**Privacy policy:** [PRIVACY.md](https://github.com/drlahori/Rasid-releases/blob/main/PRIVACY.md)
+**Privacy policy:** [PRIVACY.md](https://github.com/drlahori/InvoBag/blob/main/PRIVACY.md)
 
 **Contact:** [send us a message](https://script.google.com/macros/s/AKfycbyi9lzr3-5w6ikKGk8RnHyWxvQdgxPS9TpJ7s39sZHY3yEXRSt5X6dKlIfzzIvXkdh9/exec) — or use **Contact support** inside the app.
 
