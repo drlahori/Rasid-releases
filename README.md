@@ -12,6 +12,6 @@
 
 **Privacy policy:** [PRIVACY.md](https://github.com/drlahori/Rasid-releases/blob/main/PRIVACY.md)
 
-**Contact:** [send us a message](https://script.google.com/macros/s/AKfycbwYp2fA2YJHbWX84-1163vJtelhPiawvWqMt_DyjF5ssnLSx2wxwdSnEvOFGHbmdQkd/exec) — or use **Contact support** inside the app.
+**Contact:** [send us a message](https://script.google.com/macros/s/AKfycbyi9lzr3-5w6ikKGk8RnHyWxvQdgxPS9TpJ7s39sZHY3yEXRSt5X6dKlIfzzIvXkdh9/exec) — or use **Contact support** inside the app.
 
 © 2026 InvoBag. All rights reserved.
