@@ -20,6 +20,8 @@ If you forget the app's password, we can email a code to the address registered 
 ## Account and activation
 When you create your account we receive your **name, email address and mobile number** and your phone's **device ID**, so we can verify your email, activate your licence, keep one account per phone and give you support. We use them only for that and never sell or share them.
 
+To check your mobile number, your messages app sends one text from your SIM to your own number, at your SIM's normal price. InvoBag has no permission to read your texts: Android's Google Play services gives it only that one text. We receive the number, and if and when it was checked.
+
 ## Fingerprint unlock
 Fingerprint unlock is handled by Android. InvoBag never receives or stores your fingerprint — Android only tells InvoBag whether it matched.
 
