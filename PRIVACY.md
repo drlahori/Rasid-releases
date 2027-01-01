@@ -10,6 +10,9 @@ Your customers, items, prices, orders, invoices, estimates and payments are stor
 ## Google Drive backup (optional)
 If you choose **Connect Google Drive**, InvoBag asks Google for permission to create and read **only the files InvoBag itself makes** (Google's `drive.file` permission). InvoBag saves your backup file in a folder called **InvoBag Backups** in **your own** Google Drive, so you can restore it on a new phone. InvoBag cannot see, change or delete any other file in your Drive. The backup is sent directly from your phone to your Google Drive — never to us. You can disconnect at any time in **More › Backup & restore**, and you can delete the backups from your Drive yourself.
 
+## Locked backups and forgotten passwords
+Once you confirm your email or save a recovery code in the app, your backups are locked and open only in InvoBag with your password, a code we send to your confirmed email, or your recovery code. To open one with an emailed code, the app sends our service a small locked part of the backup that holds your email address and the key of that one backup, never your customers, prices or invoices. We use it to send you the code and give the key back to your app, and we keep only the time and a shortened email address. You can turn off codes by email in **More › Backup & restore**.
+
 ## Account and activation
 When you create your account we receive your **name, email address and mobile number** and your phone's **device ID**, so we can verify your email, activate your licence, keep one account per phone and give you support. We use them only for that and never sell or share them.
 
