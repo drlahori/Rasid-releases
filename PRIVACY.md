@@ -32,7 +32,7 @@ InvoBag uses notifications for app updates and the optional evening summary. Upd
 If you send a message from **Contact support**, we receive the message and your account details so we can reply.
 
 ## Your choices
-You can export, back up, restore or delete your data from inside the app at any time. To ask about your account information or have it removed, use **Contact support** in the app, or our [contact form](https://script.google.com/macros/s/AKfycbwYp2fA2YJHbWX84-1163vJtelhPiawvWqMt_DyjF5ssnLSx2wxwdSnEvOFGHbmdQkd/exec).
+You can export, back up, restore or delete your data from inside the app at any time. To ask about your account information or have it removed, use **Contact support** in the app, or our [contact form](https://script.google.com/macros/s/AKfycbyi9lzr3-5w6ikKGk8RnHyWxvQdgxPS9TpJ7s39sZHY3yEXRSt5X6dKlIfzzIvXkdh9/exec).
 
 ## Contact
-Send us a message with our [contact form](https://script.google.com/macros/s/AKfycbwYp2fA2YJHbWX84-1163vJtelhPiawvWqMt_DyjF5ssnLSx2wxwdSnEvOFGHbmdQkd/exec) — or use **Contact support** inside the app.
+Send us a message with our [contact form](https://script.google.com/macros/s/AKfycbyi9lzr3-5w6ikKGk8RnHyWxvQdgxPS9TpJ7s39sZHY3yEXRSt5X6dKlIfzzIvXkdh9/exec) — or use **Contact support** inside the app.
